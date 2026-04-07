@@ -1,5 +1,3 @@
-/* tem como otimizar eu acredito */
-
 #include <stdio.h>
 #include <math.h>
 #include <string.h>
