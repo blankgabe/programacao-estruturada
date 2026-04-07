@@ -17,5 +17,5 @@ int main(){
         resp=n1/n2;
         printf("%f dividido por %f e:\n%f",n1,n2,resp);
     }
-    
+    return 0;
 }
