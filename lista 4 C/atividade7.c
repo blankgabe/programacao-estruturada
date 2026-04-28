@@ -40,10 +40,10 @@ int main(){
                 }
             }
         } while (num > 9 || num < 1);
-        for(i=0;i<9;i++){
-            //teria q fazer 9 for ou tem jeito mais facil????
-        }
+        
     }
-
+    for(i=0;i<9;i++){
+        //tem q fazer 9 for :(
+    }
     return 0;
 }
