@@ -17,7 +17,7 @@ int main(){
         } */
     }
     for(x=0;x<tamanho;x++){
-        printf("%c "tolower(frase[x]));
+        printf("%c ",tolower(frase[x]));
     }
 
 }

@@ -21,11 +21,11 @@ int main(){
     for(x=0;x<tamanho;x++){
         printf("%c",fraseolixinal[x]);
     }
-    printf("\nso as letra da frase olixnal:\n");
+    printf("\nso as letra da frase olixinal:\n");
     for(x=0;x<cont1;x++){
         printf("%c",frase1[x]);
     }
-    printf("\ntudo menos as letras da frase olixnal:\n");
+    printf("\ntudo menos as letras da frase olixinal:\n");
     for(x=0;x<cont2;x++){
         printf("%c",frase2[x]);
     }
