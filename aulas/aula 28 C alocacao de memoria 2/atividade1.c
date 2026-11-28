@@ -37,7 +37,7 @@ int main(){
         }
         printf("\n");
     }
-    printf(c=0;c<col;c++){
+    for(c=0;c<col;c++){
         printf("%f",vet[c]);
     }
 
