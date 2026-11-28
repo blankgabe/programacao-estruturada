@@ -7,13 +7,13 @@ int main (){
         scanf("%i",&n);
         if(n<=20 && n<0){   
             for(j=0;n<j;j++){
-                printf("*")
+                printf("*");
             }
             printf("\n");
         }
         else{
             printf("insira um numero valido!");
-            i--
+            i--;
         }
     }
     return 0;
