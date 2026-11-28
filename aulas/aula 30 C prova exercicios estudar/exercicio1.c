@@ -82,7 +82,7 @@ int main (){
     notas_turma = (float**)malloc(quant_aluno*sizeof(float));
     cadastro(alunos,quant_aluno);
     for(i=0;i<quant_aluno;i++){
-        notas_turma[i]=(float)malloc(3*sizeof(float));
+        notas_turma[i]=(float*)malloc(3*sizeof(float));
     }
     for(i=0;i<quant_aluno;i++){
         for(j=0;j<quant_aluno;i++){

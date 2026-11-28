@@ -8,7 +8,7 @@ int main(){
     //vet = (int*)malloc(tamanho*sizeof(int));
     vet = (int*)calloc(tamanho,sizeof(int));
     if(vet==NULL){
-        printf("deu b.o aq bigode no tamanho");
+        printf("erro na alocacao");
         exit(1);
     }
     printf("digite %i valores: ",tamanho);
@@ -18,12 +18,12 @@ int main(){
     for(i=0;i<tamanho;i++){
         printf("%i\t",vet[i]);
     }
-    printf("quantas positions a mais tu quer truta? ");
+    printf("quantas posicoes adicionais? ");
     scanf("%i", &qtd);
     tamanho += qtd;
     vet = (int*)realloc(vet,qtd*sizeof(int));
     if(vet==NULL){
-        printf("deu b.o aq bigode no tamanho");
+        printf("deu erro na alocacao");
         exit(2);
     }
     printf("insira mais %i valores",qtd);

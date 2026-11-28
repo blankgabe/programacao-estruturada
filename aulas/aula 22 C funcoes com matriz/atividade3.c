@@ -9,7 +9,7 @@ void ler(int vet[],int tam){
 }
 void imprime(int vet[],int tam){
     int i;
-    printf("\nmostrandoooo\n");
+    printf("\nmostrando\n");
     for(i=0;i<tam;i++){
         printf("%i\n",vet[i]);
     }

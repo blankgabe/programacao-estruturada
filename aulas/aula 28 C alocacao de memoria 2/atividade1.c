@@ -11,7 +11,7 @@ int main(){
         exit(1);
     }
     for(l=0;l<lin;l++){
-        mat[l]=(float)malloc(col*sizeof(float));
+        mat[l]=(float*)malloc(col*sizeof(float));
         if(mat[l]==NULL){
             exit(2);
         }

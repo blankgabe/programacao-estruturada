@@ -43,15 +43,15 @@ int main(){
 
 
     
-    printf("imprindo vetor normal:\n")
+    printf("imprindo vetor normal:\n");
     for(i=0;i<8;i++){
         printf("%i\t",vet[i]);
     }
-    printf("imprindo vetor positivo:\n")
+    printf("imprindo vetor positivo:\n");
     for(i=0;i<qntpos;i++){
         printf("%i\t",pos[i]);
     }
-    printf("imprindo vetor negativo:\n")
+    printf("imprindo vetor negativo:\n");
     for(i=0;i<qntneg;i++){
         printf("%i\t",neg[i]);
     }
